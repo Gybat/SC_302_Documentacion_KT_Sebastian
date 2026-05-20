@@ -1,1 +1,6 @@
-# SC_302_Documentacion_KT_Sebastian
+# SC\_302\_Documentacion\_KT\_Sebastian
+
+
+
+Esta es mi primera practica con GitHub.
+
